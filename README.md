@@ -17,23 +17,21 @@ There are no ads. Plus is an optional subscription, monthly or yearly. Organizat
 
 ## Pages
 
-| Page | Source | Address after deploy |
+| Page | Source | Address |
 |---|---|---|
-| Home | [`public/index.html`](public/index.html) | https://focuskit-ef274.web.app |
-| [Privacy Policy](privacy.md) | [`public/privacy.html`](public/privacy.html) | https://focuskit-ef274.web.app/privacy |
-| [Terms of Service](terms.md) | [`public/terms.html`](public/terms.html) | https://focuskit-ef274.web.app/terms |
-| [Support](support.md) | [`public/support.html`](public/support.html) | https://focuskit-ef274.web.app/support |
-| [Account deletion](account-deletion.md) | [`public/account-deletion.html`](public/account-deletion.html) | https://focuskit-ef274.web.app/account-deletion |
+| Home | [`public/index.html`](public/index.html) | https://zeyekey.github.io/-focuskit.app/public/ |
+| [Privacy Policy](privacy.md) | [`public/privacy.html`](public/privacy.html) | https://zeyekey.github.io/-focuskit.app/public/privacy |
+| [Terms of Service](terms.md) | [`public/terms.html`](public/terms.html) | https://zeyekey.github.io/-focuskit.app/public/terms |
+| [Support](support.md) | [`public/support.html`](public/support.html) | https://zeyekey.github.io/-focuskit.app/public/support |
+| [Account deletion](account-deletion.md) | [`public/account-deletion.html`](public/account-deletion.html) | https://zeyekey.github.io/-focuskit.app/public/account-deletion |
 
 The app and the store forms use the addresses in the last column. Each page is in Turkish and English.
 
 ## Publish
 
-```
-firebase deploy --only hosting --project focuskit-ef274
-```
+GitHub Pages publishes this repository from `main`, so a merge is all it takes. The repository has to stay public. Do not rename it or move `public/`: the app and the store forms point to these addresses.
 
-This publishes the `public/` folder and nothing else. The app repository holds the same `public/` folder and publishes to the same addresses, so change both when the text changes. The `.md` files here repeat the same text for reading on GitHub.
+The `.md` files repeat the same text for reading on GitHub. Change both when the text changes.
 
 See also the [changelog](CHANGELOG.md).
 
