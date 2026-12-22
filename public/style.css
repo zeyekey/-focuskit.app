@@ -1,0 +1,14 @@
+body{margin:0;background:#F4EFE6;color:#1E1E1E;font:17px/1.6 system-ui,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:2rem 1.25rem 4rem}
+h1,h2{color:#123B2D;line-height:1.25}
+h2{margin-top:2rem}
+a{color:#123B2D}
+nav a{margin-right:1rem}
+table{border-collapse:collapse;width:100%}
+td,th{border:1px solid #C9C6BD;padding:.5rem;text-align:left;vertical-align:top}
+hr{margin:3rem 0;border:0;border-top:1px solid #C9C6BD}
+.cta{display:inline-block;background:#123B2D;color:#fff;padding:.8rem 1.2rem;border-radius:.6rem;text-decoration:none}
+@media(prefers-color-scheme:dark){body{background:#141a17;color:#eee}
+h1,h2,a{color:#a9cdb8}
+.cta{color:#fff}
+}

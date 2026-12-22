@@ -1,38 +1,63 @@
-# FocusKit — Account Deletion
+# FocusKit hesabını sil
 
-_Last updated: June 2026_
+FocusKit (Charis Technologie) hesabını ve ona bağlı verileri istediğin zaman sildirebilirsin.
 
-You can permanently delete your FocusKit account and all associated data at any time. This page explains how, and what happens when you do.
+## Uygulama olmadan
 
-## How to delete your account
+Kayıtlı e-posta adresinden bize yaz. Uygulamayı yeniden kurman gerekmez. Talebi en geç 30 gün içinde tamamlarız.
 
-1. Open the FocusKit app on your device.
-2. Go to **Settings**.
-3. Tap **Delete Account**.
-4. Confirm the deletion when prompted.
+[E-posta ile silme talebi gönder](mailto:focuskit.support@gmail.com?subject=FocusKit%20account%20deletion%20request)
 
-Your account and data will be deleted within 30 days of your request.
+Düğme çalışmazsa: <focuskit.support@gmail.com>, konu “FocusKit hesap silme”.
 
-## What gets deleted
+## Uygulamadan
 
-When you delete your account, the following data is permanently removed from our systems:
+1.  **Ayarlar** ekranını aç.
+2.  En alttaki **Hesap** bölümünü aç, **Hesabı sil** düğmesine dokun ve onayla.
 
-- Your email address and authentication credentials
-- All Focus Session records (titles, durations, completion status)
-- Daily Plans and Weekly Plans
-- Shutdown Ritual entries and history
-- Notification tokens (FCM)
-- Premium package / activation status linked to your account
+Bir süredir giriş yapmadıysan, güvenlik için önce yeniden giriş yapman istenebilir. Hesapsız kullanıyorsan verilerini yalnızca uygulamadan silebilirsin, çünkü bizde seni tanıyacak bir bilgi yoktur.
 
-## What is retained
+## Aboneliğin varsa
 
-- Anonymous, aggregated analytics that cannot be tied back to your individual account (e.g. overall app usage statistics) may be retained for product improvement purposes.
-- If you are part of a FocusKit Corporate team, anonymized team-level aggregate participation data (which never included your individual data) is unaffected by your personal account deletion.
+Hesabı silmek aboneliği durdurmaz. Önce [Google Play abonelikler](https://play.google.com/store/account/subscriptions) ya da [App Store abonelikler](https://apps.apple.com/account/subscriptions) sayfasından iptal et, yoksa mağaza ücret almaya devam eder.
 
-## Can't access the app?
+## Silinenler
 
-If you no longer have access to the app (e.g. you uninstalled it or lost your login credentials) but want to request account deletion, email us at:
+Giriş hesabı, e-posta, ad ve profil; planlar, odak seansları, kapanış notları, yoklama yanıtları ve program ilerlemesi. Uygulamadan silersen cihazdaki kopya da temizlenir.
 
-- **focuskit.app@gmail.com**
+## Kalanlar
 
-Please include the email address associated with your account so we can locate and delete your data. We will confirm once the deletion is complete.
+Kişiyle ilişkilendirilmeyen toplu kurumsal sayılar ve yeniden kullanılmaması için aktivasyon kodunun kullanım kaydı. Bir satın almanın veya Plus hediyesinin hangi hesaba bağlı olduğunu gösteren kayıt da kalır; içinde ad ya da e-posta yoktur. Bu kayıt, aboneliğin yeni hesabına taşınabilmesi ve hediyenin yeniden kullanılmaması içindir. Analiz ve çökme kayıtları Firebase'in saklama süreleri dolunca silinir.
+
+---
+
+# Delete your FocusKit account
+
+You can have your FocusKit (Charis Technologie) account and its data deleted at any time.
+
+## Without the app
+
+Email us from your registered address. You do not need to reinstall the app. We complete requests within 30 days.
+
+[Request deletion by email](mailto:focuskit.support@gmail.com?subject=FocusKit%20account%20deletion%20request)
+
+If the button does not work: <focuskit.support@gmail.com>, subject “FocusKit account deletion request”.
+
+## In the app
+
+1.  Open **Settings**.
+2.  Open **Account** at the bottom, tap **Delete account** and confirm.
+
+If you have not signed in recently, you may be asked to sign in again first, for security. If you use the app without an account, you can only delete your data in the app, because we hold nothing that identifies you.
+
+## If you have a subscription
+
+Deleting your account does not stop a subscription. Cancel it first in [Google Play subscriptions](https://play.google.com/store/account/subscriptions) or [App Store subscriptions](https://apps.apple.com/account/subscriptions), or the store will keep charging you.
+
+## What is deleted
+
+Your sign-in account, email, name, and profile; plans, focus sessions, end-of-day notes, check-in answers, and program progress. Deleting in the app also clears the copy on your device.
+
+## What is kept
+
+Corporate totals that are not linked to a person, and the usage record of your activation code so it cannot be used again. The record that links a purchase or a Plus gift to an account is also kept; it holds no name or email. It lets your subscription move to a new account and stops a gift from being used twice. Analytics and crash records are removed when Firebase's retention periods end.

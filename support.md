@@ -1,31 +1,97 @@
-# FocusKit — Support & FAQ
+# FocusKit Destek
 
-Experiencing an issue with your FocusKit ritual? Check our frequently asked questions below, or reach out directly to our support team.
+E-posta: <focuskit.support@gmail.com>. 2 iş günü içinde yanıtlamayı hedefleriz.
 
-## Frequently Asked Questions
+## Ücretsiz plan ve Plus
 
-### My QR code / activation code from the box is not working. What should I do?
+Ücretsiz planda günde 2 odak seansı yapar ve son 3 günün geçmişini görürsün. FocusKit Plus sınırsız seansı, Kapanış Ritüelini, haftalık planı, tekrar eden planları, haftalık raporu, bütün geçmişini ve tema seçeneklerini açar. Uygulamada reklam yoktur.
 
-Please ensure that the activation code on the card inside your physical kit has not been scanned previously. If you encounter a verification error, please email us at **focuskit.app@gmail.com** along with a photo of your box or receipt, and we will issue a replacement code right away.
+## Aboneliği yönet ya da iptal et
 
-### Does the focus timer stop if I lock my phone or push the App to the background?
+FocusKit Plus aboneliğini [Google Play abonelikler](https://play.google.com/store/account/subscriptions) ya da [App Store abonelikler](https://apps.apple.com/account/subscriptions) sayfasından yönet. Uygulamayı kaldırmak veya hesabı silmek aboneliği iptal etmez.
 
-No. FocusKit is intentionally designed to let you park your phone away. If you lock your device or switch apps, our background system tracks the duration seamlessly. When you return to the App, your elapsed focus progress will automatically calculate and update without losing your session data.
+## Ödedim ama Plus açılmadı
 
-### Can my employer see my daily focuses, small wins, or personalized notes?
+Ayarlar > Plus'ı incele ekranında **Satın almayı geri yükle**'ye dokun. Satın aldığın mağaza hesabını ve FocusKit hesabını kullandığından emin ol. Yine açılmazsa bize yaz ve mağazadan gelen sipariş numarasını ekle.
 
-Absolutely not. Your daily focuses, notes, distractions list, and personal logs are completely private to your individual account. Your company dashboard only aggregates anonymous data (e.g., total focused minutes across the team) to evaluate general engagement without ever tracking individual performance.
+## Seans bitince zil geç çalıyor
 
-### How do I delete my account?
+Android'de seansa başlamadan önce **Bitiş zili** satırındaki **İzin ver** düğmesine dokun ve alarmlara izin ver. Ekran kapalıyken de sayaç işler.
 
-Open the App, go to **Settings → Delete Account**, and confirm. This permanently removes your account and associated data. See our [Account Deletion Policy](account-deletion.md) for full details.
+## Hatırlatmalar gelmiyor
 
-### I lost access to my physical kit's activation card. Can I still get premium?
+Hatırlatmaları Ayarlar > Hatırlatmalar bölümünden aç. Yine gelmiyorsa telefonunun ayarlarında FocusKit bildirimlerine izin ver.
 
-Yes — email us with a photo of your box or original receipt and we'll issue a replacement activation code.
+## Seansı erken bitirdim
 
-## Get in Touch
+5 dakikadan kısa seanslar kaydedilmez. Daha uzun seanslarda odaklandığın dakikalar kaydedilir ama seans hedefine ve bahçene sayılmaz.
 
-For any technical issues, feedback, or custom account requests, our team is available 24/7. We aim to respond within 24 hours:
+## Hesapsız kullanıyorum
 
-- **Support Email:** focuskit.app@gmail.com
+Kayıtların telefonunda durur. Telefonunu değiştirmeden önce Ayarlar'dan hesap oluştur. Eski kayıtların ücretsiz planda yeni telefona taşınmaz, Plus ile hesabına yedeklenir.
+
+## Şifremi unuttum
+
+Kayıtlı e-posta adresinden bize yaz, sana sıfırlama bağlantısı gönderelim.
+
+## Hediye ve kurum kodu
+
+Android'de Ayarlar > Hediye ve kurum kodu bölümünü aç. Kurum kodunda QR kodu tarayabilir ya da kodu elle yazabilirsin. Kodlar tek kullanımlıktır.
+
+## İşverenim yazdıklarımı görür mü?
+
+Hayır. Kurumsal planda şirketin yalnızca ekibin toplu sayılarını görür. Ayrıntısı [Gizlilik Politikası](privacy.md)'nda.
+
+## Hesap silme
+
+Ayarlar > Hesap > Hesabı sil. Uygulamaya giremiyorsan [hesap silme sayfasını](account-deletion.md) aç.
+
+---
+
+# FocusKit Support
+
+Email: <focuskit.support@gmail.com>. We aim to reply within 2 business days.
+
+## Free plan and Plus
+
+On the free plan you can do 2 focus sessions a day and see the last 3 days of history. FocusKit Plus opens unlimited sessions, the Shutdown Ritual, weekly and repeating plans, the weekly report, your full history, and themes. The app has no ads.
+
+## Manage or cancel your subscription
+
+Manage FocusKit Plus in [Google Play subscriptions](https://play.google.com/store/account/subscriptions) or [App Store subscriptions](https://apps.apple.com/account/subscriptions). Uninstalling the app or deleting your account does not cancel a subscription.
+
+## I paid but Plus did not open
+
+Open Settings > See Plus and tap **Restore purchase**. Check that you are using the store account and the FocusKit account you bought it with. If it still does not open, email us with the order number from the store.
+
+## The bell at the end of a session is late
+
+On Android, tap **Allow** next to **End bell** before you start a session, then allow alarms. The timer keeps running while the screen is off.
+
+## Reminders do not arrive
+
+Turn them on under Settings > Reminders. If they still do not arrive, allow FocusKit notifications in your phone's settings.
+
+## I ended a session early
+
+Sessions under 5 minutes are not saved. For longer ones your focused minutes are saved, but the session does not count toward your goal or your garden.
+
+## I use the app without an account
+
+Your records stay on your phone. Create an account in Settings before you change phones. On the free plan older records do not move to a new phone. With Plus they are backed up to your account.
+
+## I forgot my password
+
+Email us from your registered address and we will send you a reset link.
+
+## Gift and organization codes
+
+On Android, open Settings > Gift and organization codes. For an organization code you can scan the QR code or type it in. Codes are single-use.
+
+## Can my employer see what I write?
+
+No. With a Corporate plan your company sees team totals only. The [Privacy Policy](privacy.md) has the details.
+
+## Delete your account
+
+Settings > Account > Delete account. If you cannot open the app, use the [account deletion page](account-deletion.md).

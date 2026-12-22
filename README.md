@@ -1,42 +1,40 @@
 # FocusKit
 
-A premium, minimalist, behavior-oriented digital ritual assistant designed to work seamlessly with physical FocusKit desk reset kits.
+FocusKit is a calm focus ritual app from Charis Technologie. **Open less. Focus more.**
 
-**Open less. Focus more.**
+Choose one task, put your phone away, focus for 25 minutes, and close the day in a few quiet lines. The app is all you need: there is no box or physical kit.
 
-## What is FocusKit?
+## Free and Plus
 
-FocusKit is not a standalone Pomodoro utility. It's a physical-digital system: the mobile app initiates and supports rituals (a 25-minute focus session, phone parking, screen breaks, an evening shutdown ritual) that are designed to happen mostly *away* from the screen, alongside physical tools included in the FocusKit box — a Focus Planner, a 25-minute hourglass, and a Phone Parking pouch.
-
-## Tiers
-
-| Tier | Premium duration | Notes |
+| | Free | FocusKit Plus |
 |---|---|---|
-| Starter | 14 days | Free trial tier |
-| Signature | 90 days (3 months) | Activated via QR/code in the Signature Desk Reset Kit |
-| Corporate | 180–365 days | Team accounts; individual data never shown to employer |
+| Focus sessions | 2 a day | Unlimited |
+| History | Last 3 days | All of it, backed up to your account |
+| 14-day focus program, Focus Garden, daily check-in | Yes | Yes |
+| Shutdown Ritual, weekly plan, repeating plans, weekly report, themes | No | Yes |
 
-## Core rituals
+There are no ads. Plus is an optional subscription, monthly or yearly. Organizations can give their team access with single-use codes.
 
-- **Focus Ritual** — a guided 25-minute focus session with phone parking and a visual hourglass timer
-- **Daily Plan** — main focus, second focus, and one small win for the day
-- **Weekly Plan** — top outcomes, things to reduce, one thing to protect
-- **Shutdown Ritual** — an evening close-out: what you completed, what you'll start with tomorrow, what you're leaving behind
+## Pages
 
-## Project documentation
+| Page | Source | Address |
+|---|---|---|
+| Home | [`public/index.html`](public/index.html) | https://zeyekey.github.io/-focuskit.app/public/ |
+| [Privacy Policy](privacy.md) | [`public/privacy.html`](public/privacy.html) | https://zeyekey.github.io/-focuskit.app/public/privacy |
+| [Terms of Service](terms.md) | [`public/terms.html`](public/terms.html) | https://zeyekey.github.io/-focuskit.app/public/terms |
+| [Support](support.md) | [`public/support.html`](public/support.html) | https://zeyekey.github.io/-focuskit.app/public/support |
+| [Account deletion](account-deletion.md) | [`public/account-deletion.html`](public/account-deletion.html) | https://zeyekey.github.io/-focuskit.app/public/account-deletion |
 
-- [Privacy Policy](privacy.md)
-- [Terms and Conditions](terms.md)
-- [Support & FAQ](support.md)
-- [Account Deletion](account-deletion.md)
-- [Changelog](CHANGELOG.md)
+The app and the store forms use the addresses in the last column. Each page is in Turkish and English.
 
-## Tech stack
+## Publish
 
-- Flutter (Android & iOS)
-- Firebase (Auth, Firestore, Analytics, FCM)
-- Local-first persistence (Hive) with optional cloud sync for premium users
+GitHub Pages publishes this repository from `main`, so a merge is all it takes. The repository has to stay public. Do not rename it or move `public/`: the app and the store forms point to these addresses.
+
+The `.md` files repeat the same text for reading on GitHub. Change both when the text changes.
+
+See also the [changelog](CHANGELOG.md).
 
 ## Contact
 
-- **Email:** focuskit.app@gmail.com
+focuskit.support@gmail.com

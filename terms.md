@@ -1,37 +1,85 @@
-# FocusKit — Terms and Conditions
+# FocusKit Kullanım Şartları
 
-_Last updated: June 2026_
+Son güncelleme: 22 Aralık 2026. Yayıncı: FocusKit (Charis Technologie). İletişim: <focuskit.support@gmail.com>
 
-By registering for and using the FocusKit application, you agree to comply with the following terms and conditions.
+FocusKit'i kullanarak bu şartları kabul edersin.
 
-## 1. Service Description & Physical Product Dependency
+## Hizmet
 
-FocusKit is not a standalone Pomodoro utility. It is a physical-digital system built to interact with the items in your physical FocusKit box, including the Focus Planner, 25-minute hourglass, and Phone Parking pouch. Following our core philosophy — "Open less. Focus more." — the App is engineered to initiate your physical work ritual and then step back, keeping you away from your screen rather than trapping you inside an application loop.
+FocusKit bir odak ritüeli uygulamasıdır. Temel özellikler ücretsizdir ve günlük seans sayısı ile görünen geçmiş ücretsiz planda sınırlıdır. Güncel sınırlar uygulamada yazar. Ek özellikler FocusKit Plus aboneliğiyle ya da kurumunun verdiği kodla açılır. Uygulamada reklam yoktur.
 
-## 2. Premium Activation and Account Security
+## FocusKit Plus aboneliği
 
-- Premium features (unlimited focus sessions, Shutdown Ritual history, advanced weekly reports) are unlocked exclusively via the unique, single-use QR or activation codes found inside the physical FocusKit boxes.
-- Each activation code is linked to a single account. Any automated abuse or mass redistribution of codes may result in immediate account suspension.
-- You are solely responsible for maintaining the confidentiality of your account credentials (email and password).
+Fiyat, dönem ve varsa deneme süresi satın almadan önce uygulamada ve mağazanın ödeme ekranında gösterilir. Ödeme, uygulamayı indirdiğin mağazadaki hesabından (Google Play ya da Apple Hesabı) alınır. Abonelik, dönem bitmeden iptal etmezsen aynı süreyle otomatik yenilenir. [Google Play abonelikler](https://play.google.com/store/account/subscriptions) ya da [App Store abonelikler](https://apps.apple.com/account/subscriptions) sayfasından istediğin zaman iptal edebilirsin; ödediğin dönemin sonuna kadar kullanmaya devam edersin. Uygulamayı kaldırmak veya hesabı silmek aboneliği iptal etmez. İadelerde mağazanın kuralları ve ülkendeki tüketici hukuku geçerlidir.
 
-## 3. Health & Well-being Disclaimer
+## Plus hediyesi
 
-The "Screen Break" feature (the short look-away timer) and its contextual prompts are designed as mindfulness behavioral tools to encourage healthy desk boundaries. This feature does not constitute medical advice, clinical eye care therapy, or a cure for any medical conditions. It is purely an ambient lifestyle ritual.
+Android'de aktif bir Plus abonesi 30 günde bir, 7 günlük Plus kodu gönderebilir. Kod 30 gün geçerlidir ve daha önce Plus ya da kurum planı kullanmamış tek bir hesapta çalışır. Hediye ücretsizdir, satılamaz ve kendiliğinden aboneliğe dönüşmez.
 
-## 4. No Warranty
+## Hesaplar
 
-The App is provided "as is" without warranties of any kind, to the extent permitted by applicable law. FocusKit does not guarantee specific productivity, focus, or wellbeing outcomes.
+FocusKit'i hesapsız da kullanabilirsin. Hesapsız kayıtlar telefonunu kaybeder ya da uygulamayı kaldırırsan geri getirilemez. Hesap açarsan giriş bilgilerinden sen sorumlusun. Yazdıkların sana aittir.
 
-## 5. Limitation of Liability
+## Kurum kodları
 
-To the maximum extent permitted by law, FocusKit and its operators shall not be liable for any indirect, incidental, or consequential damages arising from use of the App.
+Kurum kodları tek kullanımlıktır, tek bir hesaba bağlanır ve yeniden satılamaz. Kodun süresi bitince hesabın ücretsiz plana döner.
 
-## 6. Changes to These Terms
+## Kabul edilebilir kullanım
 
-We may update these terms from time to time. Continued use of the App after changes constitutes acceptance of the revised terms.
+Hizmeti kötüye kullanma, yetkisiz erişim deneme ve ödeme ya da kod sistemini aşmaya çalışma.
 
-## 7. Contact Us
+## Sorumluluk reddi
 
-For support regarding these terms:
+FocusKit “olduğu gibi” sunulur; kesintisiz hizmet garanti edilmez. Tıbbi cihaz değildir. Odak seansları ve yoklama içeriği tıbbi tavsiye değildir.
 
-- **Email:** focuskit.app@gmail.com
+## Sonlandırma ve hukuk
+
+Hesabını istediğin zaman [silebilirsin](account-deletion.md). Verilerini nasıl işlediğimizi [Gizlilik Politikası](privacy.md) anlatır. Bu şartları ihlal eden hesapları askıya alabiliriz. Ülkendeki zorunlu tüketici hukuku aksini öngörmedikçe Türkiye hukuku uygulanır.
+
+## Değişiklikler
+
+Şartlar değişirse bu sayfa ve tarihi güncellenir.
+
+---
+
+# FocusKit Terms of Service
+
+Last updated: 22 December 2026. Publisher: FocusKit (Charis Technologie). Contact: <focuskit.support@gmail.com>
+
+By using FocusKit you agree to these terms.
+
+## Service
+
+FocusKit is a focus ritual app. Core features are free, with a limit on daily sessions and visible history. The app shows the current limits. Additional features open with a FocusKit Plus subscription or a code from your organization. The app has no ads.
+
+## FocusKit Plus subscription
+
+The price, billing period, and any trial are shown in the app and on the store's payment screen before you buy. The store you downloaded the app from charges your account (Google Play or Apple Account). The subscription renews automatically for the same period unless you cancel before it ends. You can cancel at any time in [Google Play subscriptions](https://play.google.com/store/account/subscriptions) or [App Store subscriptions](https://apps.apple.com/account/subscriptions) and keep access until the end of the period you paid for. Uninstalling the app or deleting your account does not cancel a subscription. Refunds follow the store's rules and the consumer law of your country.
+
+## Plus gifts
+
+On Android, an active Plus subscriber can send one 7-day Plus code every 30 days. The code is valid for 30 days and works on one account that has never had Plus or an organization plan. A gift is free, cannot be sold, and does not turn into a subscription.
+
+## Accounts
+
+You can use FocusKit without an account. Records made without an account cannot be recovered if you lose your phone or uninstall the app. If you create an account, you are responsible for your sign-in credentials. What you write belongs to you.
+
+## Organization codes
+
+Organization codes are single-use, belong to one account, and cannot be resold. When the code's period ends, your account returns to the free plan.
+
+## Acceptable use
+
+Do not abuse the service, attempt unauthorized access, or try to bypass the payment or code system.
+
+## Disclaimer
+
+FocusKit is provided “as is” and uninterrupted service is not guaranteed. It is not a medical device. Focus sessions and check-in content are not medical advice.
+
+## Termination and law
+
+You can [delete your account](account-deletion.md) at any time. The [Privacy Policy](privacy.md) explains how we handle your data. We may suspend accounts that violate these terms. The law of Türkiye applies unless mandatory consumer law in your country provides otherwise.
+
+## Changes
+
+If these terms change, this page and its date are updated.

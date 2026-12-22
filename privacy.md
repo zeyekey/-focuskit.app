@@ -1,41 +1,135 @@
-# FocusKit — Privacy Policy
+# FocusKit Gizlilik Politikası
 
-_Last updated: June 2026_
+Son güncelleme: 22 Aralık 2026. Veri sorumlusu: FocusKit (Charis Technologie). İletişim: <focuskit.support@gmail.com>
 
-The FocusKit mobile application ("the App") is a premium, minimalist, and behavior-oriented digital ritual assistant designed to work alongside the physical FocusKit product set. We value your privacy and process your data solely to deliver the core features of the App.
+Bu politika, FocusKit mobil uygulamasının hangi verileri neden işlediğini ve bunları nasıl silebileceğini anlatır.
 
-## 1. Data Collected and Purposes of Use
+## Topladığımız veriler
 
-The following data is collected within the App and stored securely using our Firebase infrastructure:
+| Veri | Amaç |
+|---|---|
+| E-posta adresi, ad ve kullanıcı kimliği | Hesap açma, giriş (e-posta, Google, Apple) ve profil. Hesapsız kullanırsan yalnızca rastgele bir kullanıcı kimliği oluşur |
+| Ülke ve saat dilimi. Telefonunun bölge ve saat ayarından alınır, konumun kullanılmaz | Hatırlatma saatleri ve gün hesabı. Kayıtlı değeri Ayarlar ekranında görürsün, düzeltilmesi için bize yazabilirsin |
+| Odak seansları, seans sonunda seçtiğin duygu ve yazdığın not, günlük, haftalık ve tekrar eden planlar, gün kapanış notları | Uygulamanın temel işlevi ve ilerleme ekranı |
+| Yanıtlarsan günlük yoklama: enerji, dinlenme, stres, zihin açıklığı, nasıl bir gün umduğun ve neye ihtiyaç duyduğun | Sana kendi gidişatını göstermek. Teşhis veya tedavi için kullanılmaz |
+| Abonelik durumu: Google Play ya da App Store satın alma kaydı, ürün ve bitiş tarihi. Hediye Plus gönderir ya da kullanırsan gönderen ve kullanan hesap | FocusKit Plus özelliklerini açmak ve satın almayı doğrulamak. Kart bilgilerini mağaza işler, biz görmeyiz |
+| 14 günlük programdaki ilerlemen | Kaldığın günü göstermek |
+| Varsa kurum kodu ve bağlı olduğu şirket | Kodun kapsadığı özellikleri açmak |
+| Bildirim anahtarı ve Firebase kurulum kimliği | Bildirim altyapısı, analiz ve kararlılık |
+| Uygulama içi olaylar (Firebase Analytics), yalnızca izin verirsen | Uygulamayı geliştirmek. İzni Ayarlar ekranından geri alabilirsin |
+| Çökme kayıtları ve cihaz modeli (Firebase Crashlytics) | Hataları bulmak ve düzeltmek |
+| Bize yazdığın e-postalar ve öneriler | Sana yanıt vermek |
 
-- **Email Address:** Used for user registration, account authentication, and synchronizing your premium package across devices.
-- **Focus Session Data:** The duration of your focus slots, session titles, phone parking completion, and screen break statistics are recorded to provide insights on your "Progress" screen.
-- **Device and Analytical Data:** Anonymous crash reports and basic app performance metrics are tracked via Firebase Analytics to ensure structural stability.
-- **Notification Tokens (FCM Token):** Used to send you gentle daily focus reminders, morning reset alerts, and evening shutdown ritual prompts.
-- **Camera Access:** Requested strictly on-demand if you choose to scan the Premium QR card included in your box to activate your tier (Starter, Signature, or Corporate).
+Verilerini satmayız. Reklam göstermeyiz, reklam kimliğini toplamayız. Konum, rehber veya mikrofon verisi istemeyiz.
 
-## 2. Strict Privacy Guarantee for Corporate Users (FocusKit Corporate)
+## Veriler nerede durur
 
-If you are using the App through your employer (Corporate tier), your individual focus titles, daily focuses, notes, and specific session habits are strictly confidential and will never be shown to your company. The corporate dashboard only displays aggregate, anonymous, team-level participation data to protect your workplace peace.
+**Ücretsiz planda** planların, seansların, notların ve kapanış yazıların yalnızca telefonunda durur. Hesap bilgilerin, yoklama yanıtların ve program ilerlemen buluta kaydedilir.
 
-## 3. Data Retention and Deletion
+**Plus ya da kurumsal planda** planların, seansların, notların ve kapanış yazıların da hesabına yedeklenir. Böylece telefonunu değiştirdiğinde kaybolmazlar. Planın bitse de yedeklenen kayıtlar, sen hesabını silene kadar hesabında kalır.
 
-Your data is retained for as long as your account remains active. You may request full deletion of your account and associated data at any time. See our [Account Deletion Policy](account-deletion.md) for instructions.
+## Hangi hukuki sebeple işleriz
 
-## 4. Third-Party Services
+- **Sözleşme:** hesabını, planlarını, seanslarını ve aboneliğini sana hizmeti sunmak için işleriz.
+- **İzin:** kullanım verilerini yalnızca kabul edersen toplarız. Günlük yoklama isteğe bağlıdır, yanıtlamadan da uygulamayı kullanabilirsin.
+- **Meşru menfaat:** çökme kayıtlarını uygulamayı çalışır tutmak, satın alma ve kod kayıtlarını kötüye kullanımı önlemek için işleriz.
 
-The App uses Firebase (Google) for authentication, data storage, analytics, and push notifications. Firebase's own privacy practices are described at [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy).
+## Kiminle paylaşılır
 
-## 5. Children's Privacy
+Veriler, bizim adımıza hizmet sağlayan Google'ın Firebase hizmetlerinde (Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging, Analytics, Crashlytics) işlenir. Google bu verileri bulunduğun ülkenin dışındaki sunucularda da işleyebilir. Satın almalar Google Play ya da App Store üzerinden yapılır ve doğrulanır. Kurumsal pakette şirketin yalnızca toplu sayıları görür: kodu kullanan kişi sayısı, toplam seans, toplam dakika, program başlangıç ve bitiş sayısı ve ekibin ortalama iyilik hali skoru. Bu skor günlük yoklamalardan hesaplanır ve toplama adın olmadan eklenir. Planların, notların ve tek tek yoklama yanıtların şirketinle paylaşılmaz. Yasal zorunluluk dışında başka kimseyle paylaşım yapılmaz.
 
-FocusKit is not directed at children under 13. We do not knowingly collect personal information from children under 13.
+## Saklama ve güvenlik
 
-## 6. Changes to This Policy
+Uygulama ile Firebase arasındaki trafik şifrelidir. Buluttaki kayıtların erişim kurallarıyla hesabına bağlıdır. Cihazdaki çevrimdışı kopya uygulamanın kendi alanında durur ve ayrıca şifrelenmez; kilidi açık telefonuna erişen biri bunu okuyabilir.
 
-We may update this policy from time to time. Material changes will be reflected by updating the "Last updated" date above.
+Hesap verilerini, hesabın açık olduğu sürece saklarız. Hesabını sildiğinde hesap, profil, plan, seans, kapanış, yoklama ve program kayıtların silinir. Kişiyle ilişkilendirilmeyen toplu kurumsal sayılar kalır. Kullanılmış aktivasyon kodunun kaydı, kodun yeniden kullanılmasını önlemek için kalır. Satın almanın ya da Plus hediyesinin hangi hesaba bağlı olduğunu gösteren kayıt, aboneliğin yeni hesabına taşınabilmesi ve hediyenin yeniden kullanılmaması için kalır; içinde ad ya da e-posta yoktur. Google Play ve App Store satın alma kayıtlarını kendi kurallarına göre saklar. Analiz ve çökme kayıtları Firebase'in saklama süreleri dolunca silinir.
 
-## 7. Contact Us
+## İzinler
 
-For any questions or data requests regarding this privacy policy, please reach out to us:
+- **Kamera:** yalnızca kurumunun verdiği QR kodu okumak için. Görüntü kaydedilmez. Kodu elle de yazabilirsin.
+- **Bildirimler:** isteğe bağlı hatırlatmalar ve seans bitiş zili için.
+- **Alarmlar ve hatırlatıcılar (Android):** isteğe bağlı. Bitiş zilinin tam zamanında çalması için.
+- **Rahatsız Etme erişimi (Android):** isteğe bağlı. Yalnızca seans boyunca bildirimleri susturmak ve bitince açmak için. Bildirimlerinin içeriğini okumayız.
 
-- **Email:** focuskit.app@gmail.com
+## Hakların
+
+Verilerine erişmek, bir kopyasını almak, düzeltmek, silmek ya da işlenmesine itiraz etmek için <focuskit.support@gmail.com> adresine yaz. En geç 30 gün içinde yanıtlarız. Hesabını Ayarlar ekranından ya da [hesap silme sayfasından](account-deletion.md) silebilirsin. Kullanım verisi iznini Ayarlar > Yardım ve gizlilik bölümünden geri alabilirsin.
+
+Yanıtımız seni tatmin etmezse Türkiye'de Kişisel Verileri Koruma Kurulu'na, başka bir ülkede kendi veri koruma kurumuna şikayette bulunabilirsin.
+
+## Çocuklar
+
+FocusKit 13 yaşından küçüklere yönelik değildir ve bilerek onlardan veri toplamaz.
+
+## Değişiklikler
+
+Politika değişirse bu sayfa ve tarihi güncellenir.
+
+---
+
+# FocusKit Privacy Policy
+
+Last updated: 22 December 2026. Data controller: FocusKit (Charis Technologie). Contact: <focuskit.support@gmail.com>
+
+This policy explains what data the FocusKit mobile app handles, why, and how you can delete it.
+
+## Data we collect
+
+| Data | Purpose |
+|---|---|
+| Email address, name, and user ID | Account creation, sign-in (email, Google, Apple), and profile. If you use the app without an account, only a random user ID is created |
+| Country and time zone. Taken from your phone's region and time settings, not from your location | Reminder times and working out your day. Settings shows the saved values, and you can write to us to correct them |
+| Focus sessions, the feeling and note you add after a session, daily, weekly, and repeating plans, end-of-day notes | Core features and the progress screen |
+| The daily check-in, if you answer it: energy, rest, stress, mental clarity, the kind of day you hope for, and what you need | Showing you your own trend. Not used for diagnosis or treatment |
+| Subscription status: Google Play or App Store purchase record, product, and end date. If you send or use a Plus gift, the sending and receiving accounts | Opening FocusKit Plus features and verifying the purchase. The store handles card details and we never see them |
+| Your progress in the 14-day program | Showing the day you are on |
+| Organization code and the company it belongs to, if you use one | Opening the features the code covers |
+| Notification token and Firebase installation ID | Notification delivery, analytics, and stability |
+| In-app events (Firebase Analytics), only if you agree | Improving the app. You can withdraw this in Settings |
+| Crash logs and device model (Firebase Crashlytics) | Finding and fixing errors |
+| Emails and suggestions you send us | Replying to you |
+
+We do not sell your data. We show no ads and do not collect the advertising ID. We do not ask for location, contacts, or microphone data.
+
+## Where your data is kept
+
+**On the free plan**, your plans, sessions, notes, and end-of-day entries stay on your phone only. Your account details, check-in answers, and program progress are saved to the cloud.
+
+**With Plus or a Corporate plan**, your plans, sessions, notes, and end-of-day entries are also backed up to your account, so you keep them when you change phones. Records already backed up stay in your account after the plan ends, until you delete the account.
+
+## Our legal grounds
+
+- **Contract:** we handle your account, plans, sessions, and subscription to provide the service to you.
+- **Consent:** we collect usage data only if you agree. The daily check-in is optional and the app works without it.
+- **Legitimate interest:** we use crash logs to keep the app working, and purchase and code records to prevent misuse.
+
+## Who it is shared with
+
+Data is processed on our behalf by Google's Firebase services (Authentication, Cloud Firestore, Cloud Functions, Cloud Messaging, Analytics, Crashlytics). Google may process it on servers outside your country. Purchases are made and verified through Google Play or the App Store. With a Corporate plan, your company sees totals only: the number of people who used a code, total sessions, total minutes, program starts and completions, and the team's average wellbeing score. That score is worked out from daily check-ins and added to the total without your name. Your plans, notes, and individual check-in answers are not shared with your company. We share nothing else unless the law requires it.
+
+## Retention and security
+
+Traffic between the app and Firebase is encrypted. Access rules tie cloud records to your account. The offline copy on your device sits in the app's private storage and is not separately encrypted, so someone with access to your unlocked phone could read it.
+
+We keep account data while your account is open. When you delete your account, your account, profile, plans, sessions, end-of-day entries, check-ins, and program progress are deleted. Corporate totals that are not linked to a person remain. The record of a used activation code remains so the code cannot be used again. The record that links a purchase or a Plus gift to an account remains so your subscription can move to a new account and a gift cannot be used twice; it holds no name or email. Google Play and the App Store keep purchase records under their own rules. Analytics and crash records are removed when Firebase's retention periods end.
+
+## Permissions
+
+- **Camera:** only to read a QR code from your organization. No image is stored. You can type the code instead.
+- **Notifications:** for optional reminders and the bell at the end of a session.
+- **Alarms and reminders (Android):** optional. Rings the end bell exactly on time.
+- **Do Not Disturb access (Android):** optional. Only silences notifications during a session and turns them back on when it ends. We do not read your notifications.
+
+## Your rights
+
+To access, get a copy of, correct, or delete your data, or to object to its use, write to <focuskit.support@gmail.com>. We reply within 30 days. You can delete your account in Settings or through the [account deletion page](account-deletion.md). You can withdraw usage data consent under Settings > Help and privacy.
+
+If our answer does not satisfy you, you can complain to the data protection authority in your country. In Türkiye this is the Personal Data Protection Board (KVKK).
+
+## Children
+
+FocusKit is not directed at children under 13 and does not knowingly collect data from them.
+
+## Changes
+
+If this policy changes, this page and its date are updated.
