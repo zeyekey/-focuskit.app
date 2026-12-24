@@ -32,7 +32,7 @@ Kayıtların telefonunda durur. Telefonunu değiştirmeden önce Ayarlar'dan hes
 
 ## Şifremi unuttum
 
-Kayıtlı e-posta adresinden bize yaz, sana sıfırlama bağlantısı gönderelim.
+Giriş ekranında "Şifremi unuttum"a dokun ve e-posta adresini yaz. Yeni şifre belirleyeceğin bir bağlantı göndeririz. Birkaç dakika içinde gelmezse spam klasörüne bak. Yine de gelmediyse kayıtlı e-posta adresinden bize yaz.
 
 ## Hediye ve kurum kodu
 
@@ -82,7 +82,7 @@ Your records stay on your phone. Create an account in Settings before you change
 
 ## I forgot my password
 
-Email us from your registered address and we will send you a reset link.
+On the sign-in screen, tap "Forgot password?" and enter your email address. We will send you a link to set a new password. If it does not arrive in a few minutes, check your spam folder. If it is still missing, email us from your registered address.
 
 ## Gift and organization codes
 
