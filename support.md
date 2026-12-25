@@ -28,7 +28,7 @@ Hatırlatmaları Ayarlar > Hatırlatmalar bölümünden aç. Yine gelmiyorsa tel
 
 ## Hesapsız kullanıyorum
 
-Kayıtların telefonunda durur. Telefonunu değiştirmeden önce Ayarlar'dan hesap oluştur. Eski kayıtların ücretsiz planda yeni telefona taşınmaz, Plus ile hesabına yedeklenir.
+Kayıtların telefonunda durur. Telefonunu değiştirmeden önce Ayarlar'dan hesap oluştur. Challenge ilerlemen ve bütçen her planda hesabına kaydedilir. Planların, seansların ve notların ücretsiz planda yeni telefona taşınmaz, Plus ile hesabına yedeklenir.
 
 ## Şifremi unuttum
 
@@ -78,7 +78,7 @@ Sessions under 5 minutes are not saved. For longer ones your focused minutes are
 
 ## I use the app without an account
 
-Your records stay on your phone. Create an account in Settings before you change phones. On the free plan older records do not move to a new phone. With Plus they are backed up to your account.
+Your records stay on your phone. Create an account in Settings before you change phones. Your challenge progress and budget are saved to your account on every plan. On the free plan, your plans, sessions, and notes do not move to a new phone. With Plus they are backed up to your account.
 
 ## I forgot my password
 
