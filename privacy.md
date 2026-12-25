@@ -1,6 +1,6 @@
 # FocusKit Gizlilik Politikası
 
-Son güncelleme: 22 Aralık 2026. Veri sorumlusu: FocusKit (Charis Technologie). İletişim: <focuskit.support@gmail.com>
+Son güncelleme: 25 Aralık 2026. Veri sorumlusu: FocusKit (Charis Technologie). İletişim: <focuskit.support@gmail.com>
 
 Bu politika, FocusKit mobil uygulamasının hangi verileri neden işlediğini ve bunları nasıl silebileceğini anlatır.
 
@@ -27,6 +27,8 @@ Verilerini satmayız. Reklam göstermeyiz, reklam kimliğini toplamayız. Konum,
 **Ücretsiz planda** planların, seansların, notların ve kapanış yazıların yalnızca telefonunda durur. Hesap bilgilerin, yoklama yanıtların ve program ilerlemen buluta kaydedilir.
 
 **Plus ya da kurumsal planda** planların, seansların, notların ve kapanış yazıların da hesabına yedeklenir. Böylece telefonunu değiştirdiğinde kaybolmazlar. Planın bitse de yedeklenen kayıtlar, sen hesabını silene kadar hesabında kalır.
+
+Bütçe kayıtların (gelir, gider, birikim hedefin) hangi planda olursan ol yalnızca telefonunda durur. Bize ya da buluta gönderilmez, yedeklenmez.
 
 ## Hangi hukuki sebeple işleriz
 
@@ -69,7 +71,7 @@ Politika değişirse bu sayfa ve tarihi güncellenir.
 
 # FocusKit Privacy Policy
 
-Last updated: 22 December 2026. Data controller: FocusKit (Charis Technologie). Contact: <focuskit.support@gmail.com>
+Last updated: 25 December 2026. Data controller: FocusKit (Charis Technologie). Contact: <focuskit.support@gmail.com>
 
 This policy explains what data the FocusKit mobile app handles, why, and how you can delete it.
 
@@ -96,6 +98,8 @@ We do not sell your data. We show no ads and do not collect the advertising ID. 
 **On the free plan**, your plans, sessions, notes, and end-of-day entries stay on your phone only. Your account details, check-in answers, and program progress are saved to the cloud.
 
 **With Plus or a Corporate plan**, your plans, sessions, notes, and end-of-day entries are also backed up to your account, so you keep them when you change phones. Records already backed up stay in your account after the plan ends, until you delete the account.
+
+Your budget records (income, spending, savings goal) stay on your phone only, whichever plan you have. They are not sent to us or to the cloud, and they are not backed up.
 
 ## Our legal grounds
 
