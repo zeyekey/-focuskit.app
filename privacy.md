@@ -1,6 +1,6 @@
 # FocusKit Gizlilik Politikası
 
-Son güncelleme: 22 Aralık 2026. Veri sorumlusu: FocusKit (Charis Technologie). İletişim: <focuskit.support@gmail.com>
+Son güncelleme: 27 Aralık 2026. Veri sorumlusu: Charis Technologie (Zeynep Kurt). İletişim: <focuskit.support@gmail.com>
 
 Bu politika, FocusKit mobil uygulamasının hangi verileri neden işlediğini ve bunları nasıl silebileceğini anlatır.
 
@@ -14,6 +14,8 @@ Bu politika, FocusKit mobil uygulamasının hangi verileri neden işlediğini ve
 | Yanıtlarsan günlük yoklama: enerji, dinlenme, stres, zihin açıklığı, nasıl bir gün umduğun ve neye ihtiyaç duyduğun | Sana kendi gidişatını göstermek. Teşhis veya tedavi için kullanılmaz |
 | Abonelik durumu: Google Play ya da App Store satın alma kaydı, ürün ve bitiş tarihi. Hediye Plus gönderir ya da kullanırsan gönderen ve kullanan hesap | FocusKit Plus özelliklerini açmak ve satın almayı doğrulamak. Kart bilgilerini mağaza işler, biz görmeyiz |
 | 14 günlük programdaki ilerlemen | Kaldığın günü göstermek |
+| Hesabın varsa başladığın challenge'lar ve tamamladığın günler | İlerlemeni göstermek ve yeni telefonunda geri getirmek |
+| Hesabın varsa yazdığın bütçe kayıtları: gelir, gider, tutar, tarih, kategori, not ve birikim hedefin | Bütçeni göstermek ve yeni telefonunda geri getirmek. Banka hesabına bağlanmayız, kart bilgisi istemeyiz |
 | Varsa kurum kodu ve bağlı olduğu şirket | Kodun kapsadığı özellikleri açmak |
 | Bildirim anahtarı ve Firebase kurulum kimliği | Bildirim altyapısı, analiz ve kararlılık |
 | Uygulama içi olaylar (Firebase Analytics), yalnızca izin verirsen | Uygulamayı geliştirmek. İzni Ayarlar ekranından geri alabilirsin |
@@ -27,6 +29,8 @@ Verilerini satmayız. Reklam göstermeyiz, reklam kimliğini toplamayız. Konum,
 **Ücretsiz planda** planların, seansların, notların ve kapanış yazıların yalnızca telefonunda durur. Hesap bilgilerin, yoklama yanıtların ve program ilerlemen buluta kaydedilir.
 
 **Plus ya da kurumsal planda** planların, seansların, notların ve kapanış yazıların da hesabına yedeklenir. Böylece telefonunu değiştirdiğinde kaybolmazlar. Planın bitse de yedeklenen kayıtlar, sen hesabını silene kadar hesabında kalır.
+
+Challenge ilerlemen ve bütçe kayıtların (gelir, gider, birikim hedefin), hangi planda olursan ol hesabına kaydedilir ve yeni telefonunda giriş yapınca geri gelir. Hesap açmadan kullanırsan ikisi de yalnızca telefonunda durur.
 
 ## Hangi hukuki sebeple işleriz
 
@@ -42,7 +46,7 @@ Veriler, bizim adımıza hizmet sağlayan Google'ın Firebase hizmetlerinde (Aut
 
 Uygulama ile Firebase arasındaki trafik şifrelidir. Buluttaki kayıtların erişim kurallarıyla hesabına bağlıdır. Cihazdaki çevrimdışı kopya uygulamanın kendi alanında durur ve ayrıca şifrelenmez; kilidi açık telefonuna erişen biri bunu okuyabilir.
 
-Hesap verilerini, hesabın açık olduğu sürece saklarız. Hesabını sildiğinde hesap, profil, plan, seans, kapanış, yoklama ve program kayıtların silinir. Kişiyle ilişkilendirilmeyen toplu kurumsal sayılar kalır. Kullanılmış aktivasyon kodunun kaydı, kodun yeniden kullanılmasını önlemek için kalır. Satın almanın ya da Plus hediyesinin hangi hesaba bağlı olduğunu gösteren kayıt, aboneliğin yeni hesabına taşınabilmesi ve hediyenin yeniden kullanılmaması için kalır; içinde ad ya da e-posta yoktur. Google Play ve App Store satın alma kayıtlarını kendi kurallarına göre saklar. Analiz ve çökme kayıtları Firebase'in saklama süreleri dolunca silinir.
+Hesap verilerini, hesabın açık olduğu sürece saklarız. Hesabını sildiğinde hesap, profil, plan, seans, kapanış, yoklama, program, challenge ve bütçe kayıtların silinir. Kişiyle ilişkilendirilmeyen toplu kurumsal sayılar kalır. Kullanılmış aktivasyon kodunun kaydı, kodun yeniden kullanılmasını önlemek için kalır. Satın almanın ya da Plus hediyesinin hangi hesaba bağlı olduğunu gösteren kayıt, aboneliğin yeni hesabına taşınabilmesi ve hediyenin yeniden kullanılmaması için kalır; içinde ad ya da e-posta yoktur. Google Play ve App Store satın alma kayıtlarını kendi kurallarına göre saklar. Analiz ve çökme kayıtları Firebase'in saklama süreleri dolunca silinir.
 
 ## İzinler
 
@@ -69,7 +73,7 @@ Politika değişirse bu sayfa ve tarihi güncellenir.
 
 # FocusKit Privacy Policy
 
-Last updated: 22 December 2026. Data controller: FocusKit (Charis Technologie). Contact: <focuskit.support@gmail.com>
+Last updated: 27 December 2026. Data controller: Charis Technologie (Zeynep Kurt). Contact: <focuskit.support@gmail.com>
 
 This policy explains what data the FocusKit mobile app handles, why, and how you can delete it.
 
@@ -83,6 +87,8 @@ This policy explains what data the FocusKit mobile app handles, why, and how you
 | The daily check-in, if you answer it: energy, rest, stress, mental clarity, the kind of day you hope for, and what you need | Showing you your own trend. Not used for diagnosis or treatment |
 | Subscription status: Google Play or App Store purchase record, product, and end date. If you send or use a Plus gift, the sending and receiving accounts | Opening FocusKit Plus features and verifying the purchase. The store handles card details and we never see them |
 | Your progress in the 14-day program | Showing the day you are on |
+| If you have an account, the challenges you start and the days you complete | Showing your progress and restoring it on a new phone |
+| If you have an account, the budget records you write: income, spending, amount, date, category, note, and savings goal | Showing your budget and restoring it on a new phone. We do not connect to your bank or ask for card details |
 | Organization code and the company it belongs to, if you use one | Opening the features the code covers |
 | Notification token and Firebase installation ID | Notification delivery, analytics, and stability |
 | In-app events (Firebase Analytics), only if you agree | Improving the app. You can withdraw this in Settings |
@@ -96,6 +102,8 @@ We do not sell your data. We show no ads and do not collect the advertising ID. 
 **On the free plan**, your plans, sessions, notes, and end-of-day entries stay on your phone only. Your account details, check-in answers, and program progress are saved to the cloud.
 
 **With Plus or a Corporate plan**, your plans, sessions, notes, and end-of-day entries are also backed up to your account, so you keep them when you change phones. Records already backed up stay in your account after the plan ends, until you delete the account.
+
+Your challenge progress and budget records (income, spending, savings goal) are saved to your account on every plan, and come back when you sign in on a new phone. If you use the app without an account, both stay on your phone only.
 
 ## Our legal grounds
 
@@ -111,7 +119,7 @@ Data is processed on our behalf by Google's Firebase services (Authentication, C
 
 Traffic between the app and Firebase is encrypted. Access rules tie cloud records to your account. The offline copy on your device sits in the app's private storage and is not separately encrypted, so someone with access to your unlocked phone could read it.
 
-We keep account data while your account is open. When you delete your account, your account, profile, plans, sessions, end-of-day entries, check-ins, and program progress are deleted. Corporate totals that are not linked to a person remain. The record of a used activation code remains so the code cannot be used again. The record that links a purchase or a Plus gift to an account remains so your subscription can move to a new account and a gift cannot be used twice; it holds no name or email. Google Play and the App Store keep purchase records under their own rules. Analytics and crash records are removed when Firebase's retention periods end.
+We keep account data while your account is open. When you delete your account, your account, profile, plans, sessions, end-of-day entries, check-ins, program progress, challenges, and budget records are deleted. Corporate totals that are not linked to a person remain. The record of a used activation code remains so the code cannot be used again. The record that links a purchase or a Plus gift to an account remains so your subscription can move to a new account and a gift cannot be used twice; it holds no name or email. Google Play and the App Store keep purchase records under their own rules. Analytics and crash records are removed when Firebase's retention periods end.
 
 ## Permissions
 

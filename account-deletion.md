@@ -1,6 +1,6 @@
 # FocusKit hesabını sil
 
-FocusKit (Charis Technologie) hesabını ve ona bağlı verileri istediğin zaman sildirebilirsin.
+FocusKit hesabını ve ona bağlı verileri istediğin zaman sildirebilirsin. Yayıncı: Charis Technologie (Zeynep Kurt).
 
 ## Uygulama olmadan
 
@@ -23,7 +23,7 @@ Hesabı silmek aboneliği durdurmaz. Önce [Google Play abonelikler](https://pla
 
 ## Silinenler
 
-Giriş hesabı, e-posta, ad ve profil; planlar, odak seansları, kapanış notları, yoklama yanıtları ve program ilerlemesi. Uygulamadan silersen cihazdaki kopya da temizlenir.
+Giriş hesabı, e-posta, ad ve profil; planlar, odak seansları, kapanış notları, yoklama yanıtları, program ve challenge ilerlemesi, bütçe kayıtları. Uygulamadan silersen cihazdaki kopya da temizlenir.
 
 ## Kalanlar
 
@@ -33,7 +33,7 @@ Kişiyle ilişkilendirilmeyen toplu kurumsal sayılar ve yeniden kullanılmamas�
 
 # Delete your FocusKit account
 
-You can have your FocusKit (Charis Technologie) account and its data deleted at any time.
+You can have your FocusKit account and its data deleted at any time. Publisher: Charis Technologie (Zeynep Kurt).
 
 ## Without the app
 
@@ -56,7 +56,7 @@ Deleting your account does not stop a subscription. Cancel it first in [Google P
 
 ## What is deleted
 
-Your sign-in account, email, name, and profile; plans, focus sessions, end-of-day notes, check-in answers, and program progress. Deleting in the app also clears the copy on your device.
+Your sign-in account, email, name, and profile; plans, focus sessions, end-of-day notes, check-in answers, program and challenge progress, and budget records. Deleting in the app also clears the copy on your device.
 
 ## What is kept
 
