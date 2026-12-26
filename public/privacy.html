@@ -17,7 +17,7 @@
 <table>
 <tr><th>Veri</th><th>Amaç</th></tr>
 <tr><td>E-posta adresi, ad ve kullanıcı kimliği</td><td>Hesap açma, giriş (e-posta, Google, Apple) ve profil. Hesapsız kullanırsan yalnızca rastgele bir kullanıcı kimliği oluşur</td></tr>
-<tr><td>Ülke ve saat dilimi. Telefonunun bölge ve saat ayarından alınır, konumun kullanılmaz</td><td>Hatırlatma saatleri ve gün hesabı. Kayıtlı değeri Ayarlar ekranında görürsün, düzeltilmesi için bize yazabilirsin</td></tr>
+<tr><td>Ülke ve saat dilimi. Telefonunun bölge ve saat ayarından alınır, konumundan değil</td><td>Hatırlatma saatleri ve gün hesabı. İkisini de Ayarlar ekranından değiştirebilirsin</td></tr>
 <tr><td>Odak seansları, seans sonunda seçtiğin duygu ve yazdığın not, günlük, haftalık ve tekrar eden planlar, gün kapanış notları</td><td>Uygulamanın temel işlevi ve ilerleme ekranı</td></tr>
 <tr><td>Yanıtlarsan günlük yoklama: enerji, dinlenme, stres, zihin açıklığı, nasıl bir gün umduğun ve neye ihtiyaç duyduğun</td><td>Sana kendi gidişatını göstermek. Teşhis veya tedavi için kullanılmaz</td></tr>
 <tr><td>Abonelik durumu: Google Play ya da App Store satın alma kaydı, ürün ve bitiş tarihi. Hediye Plus gönderir ya da kullanırsan gönderen ve kullanan hesap</td><td>FocusKit Plus özelliklerini açmak ve satın almayı doğrulamak. Kart bilgilerini mağaza işler, biz görmeyiz</td></tr>
@@ -27,10 +27,11 @@
 <tr><td>Varsa kurum kodu ve bağlı olduğu şirket</td><td>Kodun kapsadığı özellikleri açmak</td></tr>
 <tr><td>Bildirim anahtarı ve Firebase kurulum kimliği</td><td>Bildirim altyapısı, analiz ve kararlılık</td></tr>
 <tr><td>Uygulama içi olaylar (Firebase Analytics), yalnızca izin verirsen</td><td>Uygulamayı geliştirmek. İzni Ayarlar ekranından geri alabilirsin</td></tr>
+<tr><td>Yaklaşık konumun (şehir ya da bölge), yalnızca kullanım verisine izin verirsen. Google Analytics bunu maskelenmiş IP adresinden çıkarır, kesin konumun alınmaz</td><td>Uygulamanın hangi bölgelerde kullanıldığını görmek</td></tr>
 <tr><td>Çökme kayıtları ve cihaz modeli (Firebase Crashlytics)</td><td>Hataları bulmak ve düzeltmek</td></tr>
 <tr><td>Bize yazdığın e-postalar ve öneriler</td><td>Sana yanıt vermek</td></tr>
 </table>
-<p>Verilerini satmayız. Reklam göstermeyiz, reklam kimliğini toplamayız. Konum, rehber veya mikrofon verisi istemeyiz.</p>
+<p>Verilerini satmayız. Reklam göstermeyiz, reklam kimliğini toplamayız. Telefonundan konum, rehber veya mikrofon izni istemeyiz.</p>
 <h2>Veriler nerede durur</h2>
 <p><strong>Ücretsiz planda</strong> planların, seansların, notların ve kapanış yazıların yalnızca telefonunda durur. Hesap bilgilerin, yoklama yanıtların ve program ilerlemen buluta kaydedilir.</p>
 <p><strong>Plus ya da kurumsal planda</strong> planların, seansların, notların ve kapanış yazıların da hesabına yedeklenir. Böylece telefonunu değiştirdiğinde kaybolmazlar. Planın bitse de yedeklenen kayıtlar, sen hesabını silene kadar hesabında kalır.</p>
@@ -61,7 +62,7 @@
 <table>
 <tr><th>Data</th><th>Purpose</th></tr>
 <tr><td>Email address, name, and user ID</td><td>Account creation, sign-in (email, Google, Apple), and profile. If you use the app without an account, only a random user ID is created</td></tr>
-<tr><td>Country and time zone. Taken from your phone's region and time settings, not from your location</td><td>Reminder times and working out your day. Settings shows the saved values, and you can write to us to correct them</td></tr>
+<tr><td>Country and time zone. Taken from your phone's region and time settings, not from your location</td><td>Reminder times and working out your day. You can change both in Settings</td></tr>
 <tr><td>Focus sessions, the feeling and note you add after a session, daily, weekly, and repeating plans, end-of-day notes</td><td>Core features and the progress screen</td></tr>
 <tr><td>The daily check-in, if you answer it: energy, rest, stress, mental clarity, the kind of day you hope for, and what you need</td><td>Showing you your own trend. Not used for diagnosis or treatment</td></tr>
 <tr><td>Subscription status: Google Play or App Store purchase record, product, and end date. If you send or use a Plus gift, the sending and receiving accounts</td><td>Opening FocusKit Plus features and verifying the purchase. The store handles card details and we never see them</td></tr>
@@ -71,10 +72,11 @@
 <tr><td>Organization code and the company it belongs to, if you use one</td><td>Opening the features the code covers</td></tr>
 <tr><td>Notification token and Firebase installation ID</td><td>Notification delivery, analytics, and stability</td></tr>
 <tr><td>In-app events (Firebase Analytics), only if you agree</td><td>Improving the app. You can withdraw this in Settings</td></tr>
+<tr><td>Your approximate location (city or region), only if you agree to share usage data. Google Analytics derives it from a masked IP address; your precise location is not collected</td><td>Seeing which regions the app is used in</td></tr>
 <tr><td>Crash logs and device model (Firebase Crashlytics)</td><td>Finding and fixing errors</td></tr>
 <tr><td>Emails and suggestions you send us</td><td>Replying to you</td></tr>
 </table>
-<p>We do not sell your data. We show no ads and do not collect the advertising ID. We do not ask for location, contacts, or microphone data.</p>
+<p>We do not sell your data. We show no ads and do not collect the advertising ID. We do not ask for location, contacts, or microphone permission on your phone.</p>
 <h2>Where your data is kept</h2>
 <p><strong>On the free plan</strong>, your plans, sessions, notes, and end-of-day entries stay on your phone only. Your account details, check-in answers, and program progress are saved to the cloud.</p>
 <p><strong>With Plus or a Corporate plan</strong>, your plans, sessions, notes, and end-of-day entries are also backed up to your account, so you keep them when you change phones. Records already backed up stay in your account after the plan ends, until you delete the account.</p>

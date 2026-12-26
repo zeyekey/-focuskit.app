@@ -9,7 +9,7 @@ Bu politika, FocusKit mobil uygulamasının hangi verileri neden işlediğini ve
 | Veri | Amaç |
 |---|---|
 | E-posta adresi, ad ve kullanıcı kimliği | Hesap açma, giriş (e-posta, Google, Apple) ve profil. Hesapsız kullanırsan yalnızca rastgele bir kullanıcı kimliği oluşur |
-| Ülke ve saat dilimi. Telefonunun bölge ve saat ayarından alınır, konumun kullanılmaz | Hatırlatma saatleri ve gün hesabı. Kayıtlı değeri Ayarlar ekranında görürsün, düzeltilmesi için bize yazabilirsin |
+| Ülke ve saat dilimi. Telefonunun bölge ve saat ayarından alınır, konumundan değil | Hatırlatma saatleri ve gün hesabı. İkisini de Ayarlar ekranından değiştirebilirsin |
 | Odak seansları, seans sonunda seçtiğin duygu ve yazdığın not, günlük, haftalık ve tekrar eden planlar, gün kapanış notları | Uygulamanın temel işlevi ve ilerleme ekranı |
 | Yanıtlarsan günlük yoklama: enerji, dinlenme, stres, zihin açıklığı, nasıl bir gün umduğun ve neye ihtiyaç duyduğun | Sana kendi gidişatını göstermek. Teşhis veya tedavi için kullanılmaz |
 | Abonelik durumu: Google Play ya da App Store satın alma kaydı, ürün ve bitiş tarihi. Hediye Plus gönderir ya da kullanırsan gönderen ve kullanan hesap | FocusKit Plus özelliklerini açmak ve satın almayı doğrulamak. Kart bilgilerini mağaza işler, biz görmeyiz |
@@ -19,10 +19,11 @@ Bu politika, FocusKit mobil uygulamasının hangi verileri neden işlediğini ve
 | Varsa kurum kodu ve bağlı olduğu şirket | Kodun kapsadığı özellikleri açmak |
 | Bildirim anahtarı ve Firebase kurulum kimliği | Bildirim altyapısı, analiz ve kararlılık |
 | Uygulama içi olaylar (Firebase Analytics), yalnızca izin verirsen | Uygulamayı geliştirmek. İzni Ayarlar ekranından geri alabilirsin |
+| Yaklaşık konumun (şehir ya da bölge), yalnızca kullanım verisine izin verirsen. Google Analytics bunu maskelenmiş IP adresinden çıkarır, kesin konumun alınmaz | Uygulamanın hangi bölgelerde kullanıldığını görmek |
 | Çökme kayıtları ve cihaz modeli (Firebase Crashlytics) | Hataları bulmak ve düzeltmek |
 | Bize yazdığın e-postalar ve öneriler | Sana yanıt vermek |
 
-Verilerini satmayız. Reklam göstermeyiz, reklam kimliğini toplamayız. Konum, rehber veya mikrofon verisi istemeyiz.
+Verilerini satmayız. Reklam göstermeyiz, reklam kimliğini toplamayız. Telefonundan konum, rehber veya mikrofon izni istemeyiz.
 
 ## Veriler nerede durur
 
@@ -82,7 +83,7 @@ This policy explains what data the FocusKit mobile app handles, why, and how you
 | Data | Purpose |
 |---|---|
 | Email address, name, and user ID | Account creation, sign-in (email, Google, Apple), and profile. If you use the app without an account, only a random user ID is created |
-| Country and time zone. Taken from your phone's region and time settings, not from your location | Reminder times and working out your day. Settings shows the saved values, and you can write to us to correct them |
+| Country and time zone. Taken from your phone's region and time settings, not from your location | Reminder times and working out your day. You can change both in Settings |
 | Focus sessions, the feeling and note you add after a session, daily, weekly, and repeating plans, end-of-day notes | Core features and the progress screen |
 | The daily check-in, if you answer it: energy, rest, stress, mental clarity, the kind of day you hope for, and what you need | Showing you your own trend. Not used for diagnosis or treatment |
 | Subscription status: Google Play or App Store purchase record, product, and end date. If you send or use a Plus gift, the sending and receiving accounts | Opening FocusKit Plus features and verifying the purchase. The store handles card details and we never see them |
@@ -92,10 +93,11 @@ This policy explains what data the FocusKit mobile app handles, why, and how you
 | Organization code and the company it belongs to, if you use one | Opening the features the code covers |
 | Notification token and Firebase installation ID | Notification delivery, analytics, and stability |
 | In-app events (Firebase Analytics), only if you agree | Improving the app. You can withdraw this in Settings |
+| Your approximate location (city or region), only if you agree to share usage data. Google Analytics derives it from a masked IP address; your precise location is not collected | Seeing which regions the app is used in |
 | Crash logs and device model (Firebase Crashlytics) | Finding and fixing errors |
 | Emails and suggestions you send us | Replying to you |
 
-We do not sell your data. We show no ads and do not collect the advertising ID. We do not ask for location, contacts, or microphone data.
+We do not sell your data. We show no ads and do not collect the advertising ID. We do not ask for location, contacts, or microphone permission on your phone.
 
 ## Where your data is kept
 
