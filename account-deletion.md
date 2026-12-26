@@ -1,6 +1,6 @@
 # FocusKit hesabını sil
 
-FocusKit (Charis Technologie) hesabını ve ona bağlı verileri istediğin zaman sildirebilirsin.
+FocusKit hesabını ve ona bağlı verileri istediğin zaman sildirebilirsin. Yayıncı: Charis Technologie (Zeynep Kurt).
 
 ## Uygulama olmadan
 
@@ -33,7 +33,7 @@ Kişiyle ilişkilendirilmeyen toplu kurumsal sayılar ve yeniden kullanılmamas�
 
 # Delete your FocusKit account
 
-You can have your FocusKit (Charis Technologie) account and its data deleted at any time.
+You can have your FocusKit account and its data deleted at any time. Publisher: Charis Technologie (Zeynep Kurt).
 
 ## Without the app
 

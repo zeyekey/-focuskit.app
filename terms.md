@@ -1,6 +1,6 @@
 # FocusKit Kullanım Şartları
 
-Son güncelleme: 22 Aralık 2026. Yayıncı: FocusKit (Charis Technologie). İletişim: <focuskit.support@gmail.com>
+Son güncelleme: 27 Aralık 2026. Yayıncı: Charis Technologie (Zeynep Kurt). İletişim: <focuskit.support@gmail.com>
 
 FocusKit'i kullanarak bu şartları kabul edersin.
 
@@ -44,7 +44,7 @@ Hesabını istediğin zaman [silebilirsin](account-deletion.md). Verilerini nas�
 
 # FocusKit Terms of Service
 
-Last updated: 22 December 2026. Publisher: FocusKit (Charis Technologie). Contact: <focuskit.support@gmail.com>
+Last updated: 27 December 2026. Publisher: Charis Technologie (Zeynep Kurt). Contact: <focuskit.support@gmail.com>
 
 By using FocusKit you agree to these terms.
 

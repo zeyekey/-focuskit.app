@@ -1,6 +1,6 @@
 # FocusKit Gizlilik Politikası
 
-Son güncelleme: 25 Aralık 2026. Veri sorumlusu: FocusKit (Charis Technologie). İletişim: <focuskit.support@gmail.com>
+Son güncelleme: 27 Aralık 2026. Veri sorumlusu: Charis Technologie (Zeynep Kurt). İletişim: <focuskit.support@gmail.com>
 
 Bu politika, FocusKit mobil uygulamasının hangi verileri neden işlediğini ve bunları nasıl silebileceğini anlatır.
 
@@ -73,7 +73,7 @@ Politika değişirse bu sayfa ve tarihi güncellenir.
 
 # FocusKit Privacy Policy
 
-Last updated: 25 December 2026. Data controller: FocusKit (Charis Technologie). Contact: <focuskit.support@gmail.com>
+Last updated: 27 December 2026. Data controller: Charis Technologie (Zeynep Kurt). Contact: <focuskit.support@gmail.com>
 
 This policy explains what data the FocusKit mobile app handles, why, and how you can delete it.
 
