@@ -4,7 +4,7 @@ E-posta: <focuskit.support@gmail.com>. 2 iş günü içinde yanıtlamayı hedefl
 
 ## Ücretsiz plan ve Plus
 
-Ücretsiz planda günde 2 odak seansı yapar ve son 3 günün geçmişini görürsün. FocusKit Plus sınırsız seansı, Kapanış Ritüelini, haftalık planı, tekrar eden planları, haftalık raporu, bütün geçmişini ve tema seçeneklerini açar. Uygulamada reklam yoktur.
+Ücretsiz planda günde 3 odak seansı yapar ve son 3 günün geçmişini görürsün. FocusKit Plus sınırsız seansı, Kapanış Ritüelini, haftalık planı, tekrar eden planları, haftalık raporu, bütün geçmişini ve tema seçeneklerini açar. Uygulamada reklam yoktur.
 
 ## Aboneliği yönet ya da iptal et
 
@@ -28,7 +28,7 @@ Hatırlatmaları Ayarlar > Hatırlatmalar bölümünden aç. Yine gelmiyorsa tel
 
 ## Hesapsız kullanıyorum
 
-Kayıtların telefonunda durur. Telefonunu değiştirmeden önce Ayarlar'dan hesap oluştur. Challenge ilerlemen ve bütçen her planda hesabına kaydedilir. Planların, seansların ve notların ücretsiz planda yeni telefona taşınmaz, Plus ile hesabına yedeklenir.
+Hesabın varsa planların, seansların, notların, Kendini Dene ilerlemen ve bütçen her planda hesabına kaydedilir. Yeni telefonunda aynı hesapla giriş yap, hepsi geri gelir. Hesap açmadan kullanıyorsan kayıtların yalnızca telefonunda durur. Telefonunu değiştirmeden önce Ayarlar'dan hesap oluştur.
 
 ## Şifremi unuttum
 
@@ -54,7 +54,7 @@ Email: <focuskit.support@gmail.com>. We aim to reply within 2 business days.
 
 ## Free plan and Plus
 
-On the free plan you can do 2 focus sessions a day and see the last 3 days of history. FocusKit Plus opens unlimited sessions, the Shutdown Ritual, weekly and repeating plans, the weekly report, your full history, and themes. The app has no ads.
+On the free plan you can do 3 focus sessions a day and see the last 3 days of history. FocusKit Plus opens unlimited sessions, the Shutdown Ritual, weekly and repeating plans, the weekly report, your full history, and themes. The app has no ads.
 
 ## Manage or cancel your subscription
 
@@ -78,7 +78,7 @@ Sessions under 5 minutes are not saved. For longer ones your focused minutes are
 
 ## I use the app without an account
 
-Your records stay on your phone. Create an account in Settings before you change phones. Your challenge progress and budget are saved to your account on every plan. On the free plan, your plans, sessions, and notes do not move to a new phone. With Plus they are backed up to your account.
+If you have an account, your plans, sessions, notes, challenge progress, and budget are saved to it on every plan. Sign in with the same account on your new phone and everything comes back. If you use the app without an account, your records stay on your phone only. Create an account in Settings before you change phones.
 
 ## I forgot my password
 

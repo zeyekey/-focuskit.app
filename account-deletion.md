@@ -23,7 +23,7 @@ Hesabı silmek aboneliği durdurmaz. Önce [Google Play abonelikler](https://pla
 
 ## Silinenler
 
-Giriş hesabı, e-posta, ad ve profil; planlar, odak seansları, kapanış notları, yoklama yanıtları, program ve challenge ilerlemesi, bütçe kayıtları. Uygulamadan silersen cihazdaki kopya da temizlenir.
+Giriş hesabı, e-posta, ad ve profil; planlar, odak seansları, kapanış notları, yoklama yanıtları, program ve Kendini Dene ilerlemesi, bütçe kayıtları. Uygulamadan silersen cihazdaki kopya da temizlenir.
 
 ## Kalanlar
 
