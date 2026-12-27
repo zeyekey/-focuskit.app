@@ -8,9 +8,10 @@ Choose one task, put your phone away, focus for 25 minutes, and close the day in
 
 | | Free | FocusKit Plus |
 |---|---|---|
-| Focus sessions | 2 a day | Unlimited |
-| History | Last 3 days | All of it, backed up to your account |
+| Focus sessions | 3 a day | Unlimited |
+| History | Last 3 days | All of it |
 | 14-day focus program, Focus Garden, daily check-in | Yes | Yes |
+| Backup to your account | Yes | Yes |
 | Shutdown Ritual, weekly plan, repeating plans, weekly report, themes | No | Yes |
 
 There are no ads. Plus is an optional subscription, monthly or yearly. Organizations can give their team access with single-use codes.

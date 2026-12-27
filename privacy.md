@@ -14,7 +14,7 @@ Bu politika, FocusKit mobil uygulamasının hangi verileri neden işlediğini ve
 | Yanıtlarsan günlük yoklama: enerji, dinlenme, stres, zihin açıklığı, nasıl bir gün umduğun ve neye ihtiyaç duyduğun | Sana kendi gidişatını göstermek. Teşhis veya tedavi için kullanılmaz |
 | Abonelik durumu: Google Play ya da App Store satın alma kaydı, ürün ve bitiş tarihi. Hediye Plus gönderir ya da kullanırsan gönderen ve kullanan hesap | FocusKit Plus özelliklerini açmak ve satın almayı doğrulamak. Kart bilgilerini mağaza işler, biz görmeyiz |
 | 14 günlük programdaki ilerlemen | Kaldığın günü göstermek |
-| Hesabın varsa başladığın challenge'lar ve tamamladığın günler | İlerlemeni göstermek ve yeni telefonunda geri getirmek |
+| Hesabın varsa başladığın Kendini Dene programları ve tamamladığın günler | İlerlemeni göstermek ve yeni telefonunda geri getirmek |
 | Hesabın varsa yazdığın bütçe kayıtları: gelir, gider, tutar, tarih, kategori, not ve birikim hedefin | Bütçeni göstermek ve yeni telefonunda geri getirmek. Banka hesabına bağlanmayız, kart bilgisi istemeyiz |
 | Varsa kurum kodu ve bağlı olduğu şirket | Kodun kapsadığı özellikleri açmak |
 | Bildirim anahtarı ve Firebase kurulum kimliği | Bildirim altyapısı, analiz ve kararlılık |
@@ -27,11 +27,9 @@ Verilerini satmayız. Reklam göstermeyiz, reklam kimliğini toplamayız. Telefo
 
 ## Veriler nerede durur
 
-**Ücretsiz planda** planların, seansların, notların ve kapanış yazıların yalnızca telefonunda durur. Hesap bilgilerin, yoklama yanıtların ve program ilerlemen buluta kaydedilir.
+**Hesabın varsa**, hangi planda olursan ol planların, seansların, notların, kapanış yazıların, Kendini Dene ilerlemen ve bütçe kayıtların (gelir, gider, birikim hedefin) hesabına kaydedilir. Yeni telefonunda giriş yapınca geri gelirler. Sen hesabını silene kadar hesabında kalırlar.
 
-**Plus ya da kurumsal planda** planların, seansların, notların ve kapanış yazıların da hesabına yedeklenir. Böylece telefonunu değiştirdiğinde kaybolmazlar. Planın bitse de yedeklenen kayıtlar, sen hesabını silene kadar hesabında kalır.
-
-Challenge ilerlemen ve bütçe kayıtların (gelir, gider, birikim hedefin), hangi planda olursan ol hesabına kaydedilir ve yeni telefonunda giriş yapınca geri gelir. Hesap açmadan kullanırsan ikisi de yalnızca telefonunda durur.
+**Hesap açmadan kullanırsan** bu kayıtlar yalnızca telefonunda durur. Yoklama yanıtların ve program ilerlemen rastgele kullanıcı kimliğinle buluta kaydedilir. Sonradan hesap açarsan telefonundaki kayıtlar hesabına eklenir. Hesap açmadan Plus ya da kurumsal plan kullanırsan planların, seansların, notların ve kapanış yazıların da rastgele kullanıcı kimliğinle buluta kaydedilir.
 
 ## Hangi hukuki sebeple işleriz
 
@@ -47,7 +45,7 @@ Veriler, bizim adımıza hizmet sağlayan Google'ın Firebase hizmetlerinde (Aut
 
 Uygulama ile Firebase arasındaki trafik şifrelidir. Buluttaki kayıtların erişim kurallarıyla hesabına bağlıdır. Cihazdaki çevrimdışı kopya uygulamanın kendi alanında durur ve ayrıca şifrelenmez; kilidi açık telefonuna erişen biri bunu okuyabilir.
 
-Hesap verilerini, hesabın açık olduğu sürece saklarız. Hesabını sildiğinde hesap, profil, plan, seans, kapanış, yoklama, program, challenge ve bütçe kayıtların silinir. Kişiyle ilişkilendirilmeyen toplu kurumsal sayılar kalır. Kullanılmış aktivasyon kodunun kaydı, kodun yeniden kullanılmasını önlemek için kalır. Satın almanın ya da Plus hediyesinin hangi hesaba bağlı olduğunu gösteren kayıt, aboneliğin yeni hesabına taşınabilmesi ve hediyenin yeniden kullanılmaması için kalır; içinde ad ya da e-posta yoktur. Google Play ve App Store satın alma kayıtlarını kendi kurallarına göre saklar. Analiz ve çökme kayıtları Firebase'in saklama süreleri dolunca silinir.
+Hesap verilerini, hesabın açık olduğu sürece saklarız. Hesabını sildiğinde hesap, profil, plan, seans, kapanış, yoklama, program, Kendini Dene ve bütçe kayıtların silinir. Kişiyle ilişkilendirilmeyen toplu kurumsal sayılar kalır. Kullanılmış aktivasyon kodunun kaydı, kodun yeniden kullanılmasını önlemek için kalır. Satın almanın ya da Plus hediyesinin hangi hesaba bağlı olduğunu gösteren kayıt, aboneliğin yeni hesabına taşınabilmesi ve hediyenin yeniden kullanılmaması için kalır; içinde ad ya da e-posta yoktur. Google Play ve App Store satın alma kayıtlarını kendi kurallarına göre saklar. Analiz ve çökme kayıtları Firebase'in saklama süreleri dolunca silinir.
 
 ## İzinler
 
@@ -101,11 +99,9 @@ We do not sell your data. We show no ads and do not collect the advertising ID. 
 
 ## Where your data is kept
 
-**On the free plan**, your plans, sessions, notes, and end-of-day entries stay on your phone only. Your account details, check-in answers, and program progress are saved to the cloud.
+**If you have an account**, your plans, sessions, notes, end-of-day entries, challenge progress, and budget records (income, spending, savings goal) are saved to it on every plan. They come back when you sign in on a new phone, and stay in your account until you delete it.
 
-**With Plus or a Corporate plan**, your plans, sessions, notes, and end-of-day entries are also backed up to your account, so you keep them when you change phones. Records already backed up stay in your account after the plan ends, until you delete the account.
-
-Your challenge progress and budget records (income, spending, savings goal) are saved to your account on every plan, and come back when you sign in on a new phone. If you use the app without an account, both stay on your phone only.
+**If you use the app without an account**, these records stay on your phone only. Your check-in answers and program progress are saved to the cloud under your random user ID. If you create an account later, the records on your phone are added to it. If you use Plus or a Corporate plan without an account, your plans, sessions, notes, and end-of-day entries are also saved to the cloud under your random user ID.
 
 ## Our legal grounds
 
